@@ -244,7 +244,11 @@ void * const TCMMMUserPropertyChangeObservanceContext = (void *)&TCMMMUserProper
 //		}
 
 		if (![emptyImageHashes containsObject:md5String]) {
+#if TARGET_OS_IPHONE
+			UIImage *image = [[UIImage alloc] initWithData:aPNGData];
+#else
 			NSImage *image = [[NSImage alloc] initWithData:aPNGData];
+#endif
 			if (image && image.size.width == 1 && image.size.height == 64.0) { // CODA has a bug if the user has no image. But it always returns a 1x64 points image.
 				[self.properties setObject:@(YES) forKey:@"HasDefaultImage"];
 			} else {

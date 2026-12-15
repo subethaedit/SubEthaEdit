@@ -12,8 +12,12 @@
 #import "TextOperation.h"
 #import "UserChangeOperation.h"
 #import "TCMMMLogStatisticsDataPoint.h"
+#if TARGET_OS_IPHONE
+extern NSString * const WrittenByUserIDAttributeName, *ChangedByUserIDAttributeName;
+#else
 #import "FoldableTextStorage.h"
 #import "PlainTextDocument.h"
+#endif
 #import "NSMutableAttributedStringSEEAdditions.h"
 
 @interface TCMMMLoggingState (TCMMMLoggingStatePrivateAdditions)
@@ -41,7 +45,7 @@
         NSDictionary *operationRep =nil;
         NSMutableArray *loggedOperations = [NSMutableArray array];
         while ((operationRep = [operationReps nextObject])) {
-            id operation = [[TCMMMLoggedOperation alloc] initWithDictionaryRepresentation:operationRep];
+            TCMMMLoggedOperation *operation = [[TCMMMLoggedOperation alloc] initWithDictionaryRepresentation:operationRep];
             if (operation) {
                 [loggedOperations addObject:operation];
                 NSString *userID = [[operation operation] userID];

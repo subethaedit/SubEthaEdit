@@ -5,11 +5,13 @@
 //	Updated by Michael Ehrmann on Fri Feb 21 2014.
 
 #import "SEEConnection.h"
+#if !TARGET_OS_IPHONE
 #import "AppController.h"
-#import "TCMHost.h"
-#import "TCMMMUserManager.h"
 #import "TCMMMUserSEEAdditions.h"
 #import "NSWorkspaceTCMAdditions.h"
+#endif
+#import "TCMHost.h"
+#import "TCMMMUserManager.h"
 #import <netdb.h>       // getaddrinfo, struct addrinfo, AI_NUMERICHOST
 
 static NSString * const HostEntryStatusResolving = @"HostEntryStatusResolving";

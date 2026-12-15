@@ -10,7 +10,9 @@
 #import "TCMBEEP.h"
 #import "TCMFoundation.h"
 #import "SEEConnection.h"
+#if !TARGET_OS_IPHONE
 #import <TCMPortMapper/TCMPortMapper.h>
+#endif
 
 @implementation SEEConnectionManager
 
@@ -25,6 +27,7 @@
 
 + (NSURL *)applicationConnectionURL {
 	NSURL *result = nil;
+#if !TARGET_OS_IPHONE
 	if ([[TCMMMBEEPSessionManager sharedInstance] isListening]) {
 		TCMPortMapper *pm = [TCMPortMapper sharedInstance];
 		NSString *URLString = [NSString stringWithFormat:@"see://%@:%d", [pm localIPAddress],[[TCMMMBEEPSessionManager sharedInstance] listeningPort]];
@@ -34,6 +37,7 @@
 		}
 		result = [NSURL URLWithString:URLString];
 	}
+#endif
     return result;
 }
 
@@ -59,7 +63,9 @@
 
 		[defaultCenter addObserver:self selector:@selector(userDidChange:) name:TCMMMUserManagerUserDidChangeNotification object:nil];
 
+#if !TARGET_OS_IPHONE
 		[defaultCenter addObserver:self selector:@selector(userDidChange:) name:TCMPortMapperDidFinishWorkNotification object:nil];
+#endif
 }
     return self;
 }
@@ -84,7 +90,9 @@
         [self connectToURL:url];
     } else {
         DEBUGLOG(@"InternetLogDomain", SimpleLogLevel, @"Entered invalid URI");
+#if !TARGET_OS_IPHONE
         NSBeep();
+#endif
     }
 }
 
@@ -241,9 +249,11 @@
     // format is service id, id in that service, onlinestatus (0=offline),groupname
     NSString *message = [NSString stringWithFormat:NSLocalizedString(@"Please join me in SubEthaEdit:\n%@\n\n(You can download SubEthaEdit from http://www.codingmonkeys.de/subethaedit )",@"iChat invitation String with Placeholder for actual URL"),[anURL absoluteString]];
     NSString *applescriptString = [NSString stringWithFormat:@"tell application \"iChat\" to send \"%@\" to buddy id \"%@:%@\"",[self quoteEscapedStringWithString:message],aServiceID,aBuddy];
+#if !TARGET_OS_IPHONE
     NSAppleScript *script = [[NSAppleScript alloc] initWithSource:applescriptString];
     // need to delay the sending so we don't try to send while in the dragging event
     [script performSelector:@selector(executeAndReturnError:) withObject:nil afterDelay:0.1];
+#endif
 }
 
 @end

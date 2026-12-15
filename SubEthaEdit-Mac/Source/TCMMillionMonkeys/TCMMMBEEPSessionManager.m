@@ -12,10 +12,12 @@
 #import "TCMHost.h"
 #import "HandshakeProfile.h"
 #import "SessionProfile.h"
+#if !TARGET_OS_IPHONE
 #import "AppController.h"
 #import <TCMPortMapper/TCMPortMapper.h>
-#import "TCMHost.h"
 #import "NSWorkspaceTCMAdditions.h"
+#endif
+#import "TCMHost.h"
 #import "PreferenceKeys.h"
 #import <netdb.h>       // getaddrinfo, struct addrinfo, AI_NUMERICHOST
 #import "TCMMMPresenceManager.h"
@@ -300,6 +302,10 @@ static TCMMMBEEPSessionManager *sharedInstance;
 }
 
 - (void)validatePortMapping {
+#if TARGET_OS_IPHONE
+	// no UPnP/NAT-PMP port mapping on iOS
+	return;
+#else
 	TCMPortMapper *pm = [TCMPortMapper sharedInstance];
 	if (self.localPortDidChange) {
 		for (TCMPortMapping *mapping in [[pm portMappings] copy]) {
@@ -313,6 +319,7 @@ static TCMMMBEEPSessionManager *sharedInstance;
 	} else {
 		[pm stop];
 	}
+#endif
 }
 
 - (void)stopListening {

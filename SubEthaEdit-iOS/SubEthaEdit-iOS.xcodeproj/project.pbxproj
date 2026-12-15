@@ -1,0 +1,1113 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07F668C59941F730E42E628E = {
+			fileRef = E4602BB88A2F242A3CE793E5;
+			isa = PBXBuildFile;
+		};
+		08130E886F4778DEEC5A1751 = {
+			fileRef = A53468AC658ACE8810F5B909;
+			isa = PBXBuildFile;
+		};
+		09C44812587FCC3985EC5BEB = {
+			fileRef = 539595EA41A2B309D636AF12;
+			isa = PBXBuildFile;
+		};
+		0C32B2AB2581FDF2E9881103 = {
+			fileRef = 101531A29493BEF0CF6BD7F8;
+			isa = PBXBuildFile;
+		};
+		0C8DF46FC0F3773C510855DE = {
+			fileRef = C750C33A390150A5C305A9D0;
+			isa = PBXBuildFile;
+		};
+		11F6D08380C3497B7AF78852 = {
+			fileRef = 5CA7993EA8524D38675B7BCD;
+			isa = PBXBuildFile;
+		};
+		146C1B2EC7D9FB45A3227F57 = {
+			fileRef = FD474EDF9F5DC8D4884A2751;
+			isa = PBXBuildFile;
+		};
+		15A95616CCF6E7CC88BD5FD7 = {
+			fileRef = D377D1E99099A02B2CBE3D0E;
+			isa = PBXBuildFile;
+		};
+		21D694A4731C645BC8B183E3 = {
+			fileRef = 275C6035DF1F053DE16453B7;
+			isa = PBXBuildFile;
+		};
+		2242E425B7E04ECE3E15DF25 = {
+			fileRef = C667CEF6D95A0B9A75774D08;
+			isa = PBXBuildFile;
+		};
+		25FC47F089A0123C31A7B255 = {
+			fileRef = 9EF617FE7CF1B018CBEA2A14;
+			isa = PBXBuildFile;
+		};
+		29C45EDBEF8DA6DEDD45238F = {
+			fileRef = 7FDF5F9040D4AFBF08DF9474;
+			isa = PBXBuildFile;
+		};
+		34977E01EE9C8B2ECEE51F2B = {
+			fileRef = 37848245BA89C30EC0893791;
+			isa = PBXBuildFile;
+		};
+		3BE7CAD06E3393308667611F = {
+			fileRef = E9CF64107B2ACAD7AFA83C9D;
+			isa = PBXBuildFile;
+		};
+		3E8BE2644A87D2E1F937AD49 = {
+			fileRef = 1158F682BCB8F9B70605165C;
+			isa = PBXBuildFile;
+		};
+		3E978D309CB354A972D13810 = {
+			fileRef = B213C3C51AA2B7694BB44536;
+			isa = PBXBuildFile;
+		};
+		49280E1F3EF386DDBE8D1255 = {
+			fileRef = 7A4CCE66A0931A78EB2BFDD7;
+			isa = PBXBuildFile;
+		};
+		4E62640BBC5D85B0A686DE02 = {
+			fileRef = 9CAFF774C02846972E98CE95;
+			isa = PBXBuildFile;
+		};
+		56AA8B08ECA9BD06D6A05B28 = {
+			fileRef = 684AE20C50B7E3CDF35D0D55;
+			isa = PBXBuildFile;
+		};
+		58B8F6E124AD9B8755621493 = {
+			fileRef = 4BF814B315CCE68729C78477;
+			isa = PBXBuildFile;
+		};
+		5A1C55D5B8EB29032915ED5E = {
+			fileRef = 50472EB1C4CF5EEDFBF80A48;
+			isa = PBXBuildFile;
+			settings = {COMPILER_FLAGS = "-fno-objc-arc"; };
+		};
+		60D300893E208E92B6C660E3 = {
+			fileRef = 9271A3FFEED3D1E05D7DE547;
+			isa = PBXBuildFile;
+		};
+		60E4615781E9B3ED41C13D20 = {
+			fileRef = 88DC80871F2C61C15C612BA1;
+			isa = PBXBuildFile;
+		};
+		676C6A12678C1123B06CE76E = {
+			fileRef = 2E61FF7A556D7DAFFD92E6A0;
+			isa = PBXBuildFile;
+		};
+		67EC0F6DB212F94F4A75BFC4 = {
+			fileRef = AA17E49A8EE7AF8593594DD0;
+			isa = PBXBuildFile;
+		};
+		69A2DEB7FAD74C04B30F1E32 = {
+			fileRef = CCC3C5FE683ABB4517363C3B;
+			isa = PBXBuildFile;
+		};
+		6A5E8694C8AA0C891589E509 = {
+			fileRef = 57C51EF1C9E40110BAA4ED23;
+			isa = PBXBuildFile;
+		};
+		70FA93727952FD472BCF26FF = {
+			fileRef = 7C98D397F6E5E3048FBC00A7;
+			isa = PBXBuildFile;
+		};
+		74E024723D2B7EBBEA9419FE = {
+			fileRef = E637417DC16EF19DE493729D;
+			isa = PBXBuildFile;
+		};
+		78347B4FCD76A27A328BFDCA = {
+			fileRef = CEEEDF83C345D6B5EDC3E336;
+			isa = PBXBuildFile;
+		};
+		7C9B0ED4F67C025A5D1652F2 = {
+			fileRef = 67B334E35E603992C471C258;
+			isa = PBXBuildFile;
+		};
+		7CDDB19FD4C77FE90F7C3078 = {
+			fileRef = 76CCE6F9486DA40B7BDBBE2C;
+			isa = PBXBuildFile;
+		};
+		7EA4A4DC3EF11BF073DCE6EC = {
+			fileRef = 92B74FAFDC3422B05CDC7392;
+			isa = PBXBuildFile;
+		};
+		80D586DCF83B89D45A6A96C4 = {
+			fileRef = C5B3BC4F3344DF8A207AD358;
+			isa = PBXBuildFile;
+		};
+		91E5115F501C11710FA49FE4 = {
+			fileRef = 1240F6FCE8177986360B8FA7;
+			isa = PBXBuildFile;
+		};
+		9B07996DF47BBDD93557A056 = {
+			fileRef = 917C15590773B48C1C2483E6;
+			isa = PBXBuildFile;
+		};
+		9C23FE83C3F420EA90D07B37 = {
+			fileRef = 578F2D4FDF57C852B740B1E4;
+			isa = PBXBuildFile;
+		};
+		9C9AD81BF12BE33EB182DFB3 = {
+			fileRef = F60FF34F7D5C798E90187257;
+			isa = PBXBuildFile;
+		};
+		9CC2E7667EF6328A059F6402 = {
+			fileRef = 21F4C1C19EA2621188C16BFD;
+			isa = PBXBuildFile;
+		};
+		9D275634577938467739BB6F = {
+			fileRef = 25A2401C0FCDD0579E7D81BD;
+			isa = PBXBuildFile;
+		};
+		9F456B069E3A93F0BB05C35C = {
+			fileRef = 4BF6B07F26F95B069D5FD29A;
+			isa = PBXBuildFile;
+		};
+		A0AC70AAA79C082A4FB2CAA1 = {
+			fileRef = 76D99B5BE64BC7AD68E303AC;
+			isa = PBXBuildFile;
+		};
+		A3B4BDA38CEAAF670D1F3285 = {
+			fileRef = 4B3DF5241ABC03902BD22316;
+			isa = PBXBuildFile;
+		};
+		A68C366F04D02535A345EF19 = {
+			fileRef = 49C52D5EF09D58F8D2215FCC;
+			isa = PBXBuildFile;
+			settings = {COMPILER_FLAGS = "-fno-objc-arc"; };
+		};
+		A887AD7171D19698199EE429 = {
+			fileRef = 925328025A649E9A6EE232B9;
+			isa = PBXBuildFile;
+		};
+		AA28A8CBC811CBB723C8785B = {
+			fileRef = 764889B5FECEE2D70FE17073;
+			isa = PBXBuildFile;
+		};
+		B293C1CFA3432493DF91B3A2 = {
+			fileRef = B41238063C92631098E726E2;
+			isa = PBXBuildFile;
+		};
+		C64596725D8F805A90B2D159 = {
+			fileRef = A91C795E37CD56FB900AB890;
+			isa = PBXBuildFile;
+			settings = {COMPILER_FLAGS = "-fno-objc-arc"; };
+		};
+		CB39D6855495E4D331F34BB3 = {
+			fileRef = 17B95C9E9D6A0AC0D415BC21;
+			isa = PBXBuildFile;
+		};
+		CC6D1CFFBFF9479A2A7E482C = {
+			fileRef = D914C61C33069ED6BE16DEFE;
+			isa = PBXBuildFile;
+		};
+		D35EA23C4095136A8C12AE09 = {
+			fileRef = A2D31CDAD7E679A11B239514;
+			isa = PBXBuildFile;
+		};
+		D65C01AC492967E2FAC146CE = {
+			fileRef = 6F4092CB75B86BA9B34322A7;
+			isa = PBXBuildFile;
+			settings = {COMPILER_FLAGS = "-fno-objc-arc"; };
+		};
+		DBBC8C9AAE5F886CCDC71393 = {
+			fileRef = 2EAB17ED5ACE5B4B521F81AF;
+			isa = PBXBuildFile;
+		};
+		E28671046125E6B93268711B = {
+			fileRef = BA4E3E426E3F207CDB14DFA5;
+			isa = PBXBuildFile;
+		};
+		E5C69F06B2A80F8B13D9AE68 = {
+			fileRef = 6EFDBA4CE95AF3E4B5D4D942;
+			isa = PBXBuildFile;
+		};
+		EE719C5FBC47B3AE17590B38 = {
+			fileRef = 79EDD92C728D8E632BAD21A1;
+			isa = PBXBuildFile;
+		};
+		F4A9586B6BF74A6E2EFC718E = {
+			fileRef = D7CE02CCD8CEF4A26A0D0421;
+			isa = PBXBuildFile;
+		};
+		FCCE83432162A5D7DCF0D4D2 = {
+			fileRef = 81D41EF809AEE8C148A405C1;
+			isa = PBXBuildFile;
+			settings = {COMPILER_FLAGS = "-fno-objc-arc"; };
+		};
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		101531A29493BEF0CF6BD7F8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ConnectionsView.swift;
+			sourceTree = "<group>";
+		};
+		1158F682BCB8F9B70605165C = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = NSStringTCMAdditions.m;
+			path = TCMFoundation/NSStringTCMAdditions.m;
+			sourceTree = "<group>";
+		};
+		1240F6FCE8177986360B8FA7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMUserManager.m;
+			path = TCMMillionMonkeys/TCMMMUserManager.m;
+			sourceTree = "<group>";
+		};
+		17B95C9E9D6A0AC0D415BC21 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = NSDateTCMAdditions.m;
+			path = TCMFoundation/NSDateTCMAdditions.m;
+			sourceTree = "<group>";
+		};
+		21F4C1C19EA2621188C16BFD = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = SEEConnection.m;
+			path = SEEConnection.m;
+			sourceTree = "<group>";
+		};
+		25A2401C0FCDD0579E7D81BD = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMSession.m;
+			path = TCMMillionMonkeys/TCMMMSession.m;
+			sourceTree = "<group>";
+		};
+		275C6035DF1F053DE16453B7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = "NSObject+TCMArcLifecycleAdditions.m";
+			path = "NSObject+TCMArcLifecycleAdditions.m";
+			sourceTree = "<group>";
+		};
+		2E61FF7A556D7DAFFD92E6A0 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			path = SEEiOSAttributedStringAdditions.m;
+			sourceTree = "<group>";
+		};
+		2EAB17ED5ACE5B4B521F81AF = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMState.m;
+			path = TCMMillionMonkeys/TCMMMState.m;
+			sourceTree = "<group>";
+		};
+		3702CC9C50705390260F0189 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = SEEiOSCommon.h;
+			sourceTree = "<group>";
+		};
+		37848245BA89C30EC0893791 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMUser.m;
+			path = TCMMillionMonkeys/TCMMMUser.m;
+			sourceTree = "<group>";
+		};
+		3F34119213574E0D5EB0BB06 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = SEECollaboration.h;
+			sourceTree = "<group>";
+		};
+		49C52D5EF09D58F8D2215FCC = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMOperation.m;
+			path = TCMMillionMonkeys/TCMMMOperation.m;
+			sourceTree = "<group>";
+		};
+		4B3DF5241ABC03902BD22316 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMHost.m;
+			path = TCMHost.m;
+			sourceTree = "<group>";
+		};
+		4BF6B07F26F95B069D5FD29A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = SEEConnectionManager.m;
+			path = SEEConnectionManager.m;
+			sourceTree = "<group>";
+		};
+		4BF814B315CCE68729C78477 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMBEEPMessage.m;
+			path = TCMBEEP/TCMBEEPMessage.m;
+			sourceTree = "<group>";
+		};
+		50472EB1C4CF5EEDFBF80A48 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = NSDictionaryTCMAdditions.m;
+			path = TCMFoundation/NSDictionaryTCMAdditions.m;
+			sourceTree = "<group>";
+		};
+		539595EA41A2B309D636AF12 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMBencodingUtilities.m;
+			path = TCMFoundation/TCMBencodingUtilities.m;
+			sourceTree = "<group>";
+		};
+		578F2D4FDF57C852B740B1E4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMBEEPListener.m;
+			path = TCMBEEP/TCMBEEPListener.m;
+			sourceTree = "<group>";
+		};
+		57C51EF1C9E40110BAA4ED23 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMBEEPSessionXMLParser.m;
+			path = TCMBEEPSessionXMLParser.m;
+			sourceTree = "<group>";
+		};
+		5CA7993EA8524D38675B7BCD = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMBEEPMessageXMLPayloadParser.m;
+			path = TCMBEEPMessageXMLPayloadParser.m;
+			sourceTree = "<group>";
+		};
+		67B334E35E603992C471C258 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMBEEPBencodedMessage.m;
+			path = TCMBEEP/TCMBEEPBencodedMessage.m;
+			sourceTree = "<group>";
+		};
+		684AE20C50B7E3CDF35D0D55 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMTransformator.m;
+			path = TCMMillionMonkeys/TCMMMTransformator.m;
+			sourceTree = "<group>";
+		};
+		6EFDBA4CE95AF3E4B5D4D942 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMBEEPProfile.m;
+			path = TCMBEEP/TCMBEEPProfile.m;
+			sourceTree = "<group>";
+		};
+		6F4092CB75B86BA9B34322A7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = PreferenceKeys.m;
+			path = PreferenceKeys.m;
+			sourceTree = "<group>";
+		};
+		764889B5FECEE2D70FE17073 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			path = TCMMMSessionUIKitHelper.m;
+			sourceTree = "<group>";
+		};
+		76CCE6F9486DA40B7BDBBE2C = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMPresenceManager.m;
+			path = TCMMillionMonkeys/TCMMMPresenceManager.m;
+			sourceTree = "<group>";
+		};
+		76D99B5BE64BC7AD68E303AC = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			path = SEEiOSDocument.m;
+			sourceTree = "<group>";
+		};
+		79EDD92C728D8E632BAD21A1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = UserAppearance.swift;
+			sourceTree = "<group>";
+		};
+		7A4CCE66A0931A78EB2BFDD7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = HandshakeProfile.m;
+			path = HandshakeProfile.m;
+			sourceTree = "<group>";
+		};
+		7C98D397F6E5E3048FBC00A7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMLoggingState.m;
+			path = TCMMillionMonkeys/TCMMMLoggingState.m;
+			sourceTree = "<group>";
+		};
+		7FDF5F9040D4AFBF08DF9474 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMRendezvousBrowser.m;
+			path = TCMFoundation/TCMRendezvousBrowser.m;
+			sourceTree = "<group>";
+		};
+		81D41EF809AEE8C148A405C1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TextOperation.m;
+			path = TextOperation.m;
+			sourceTree = "<group>";
+		};
+		8465E0FB515056D125CCEC97 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = SEEiOSDocument.h;
+			sourceTree = "<group>";
+		};
+		88DC80871F2C61C15C612BA1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMLoggedOperation.m;
+			path = TCMMillionMonkeys/TCMMMLoggedOperation.m;
+			sourceTree = "<group>";
+		};
+		8B7818C7328197245F874A15 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = SEEiOSCompatibility.h;
+			sourceTree = "<group>";
+		};
+		917C15590773B48C1C2483E6 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMBEEPBencodingProfile.m;
+			path = TCMBEEP/TCMBEEPBencodingProfile.m;
+			sourceTree = "<group>";
+		};
+		925328025A649E9A6EE232B9 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMMessage.m;
+			path = TCMMillionMonkeys/TCMMMMessage.m;
+			sourceTree = "<group>";
+		};
+		9271A3FFEED3D1E05D7DE547 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMLogStatisticsDataPoint.m;
+			path = TCMMMLogStatisticsDataPoint.m;
+			sourceTree = "<group>";
+		};
+		92B74FAFDC3422B05CDC7392 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMStatusProfile.m;
+			path = TCMMillionMonkeys/TCMMMStatusProfile.m;
+			sourceTree = "<group>";
+		};
+		9398A60530A1C93D5C6EB984 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = "SubEthaEdit-iOS-Bridging-Header.h";
+			sourceTree = "<group>";
+		};
+		9CAFF774C02846972E98CE95 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = "NSOperationQueue+TCMAdditions.m";
+			path = "NSOperationQueue+TCMAdditions.m";
+			sourceTree = "<group>";
+		};
+		9EF617FE7CF1B018CBEA2A14 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = SessionProfile.m;
+			path = SessionProfile.m;
+			sourceTree = "<group>";
+		};
+		A2D31CDAD7E679A11B239514 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SettingsView.swift;
+			sourceTree = "<group>";
+		};
+		A53468AC658ACE8810F5B909 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = NSDataTCMAdditions.m;
+			path = TCMFoundation/NSDataTCMAdditions.m;
+			sourceTree = "<group>";
+		};
+		A91C795E37CD56FB900AB890 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = SelectionOperation.m;
+			path = SelectionOperation.m;
+			sourceTree = "<group>";
+		};
+		AA17E49A8EE7AF8593594DD0 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AppModel.swift;
+			sourceTree = "<group>";
+		};
+		AAC752E9E7B980A655A97B67 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+		AD4A2A03DF1BCC4F71655CAF = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = TCMMMSessionUIKitHelper.h;
+			sourceTree = "<group>";
+		};
+		B213C3C51AA2B7694BB44536 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SubEthaEditApp.swift;
+			sourceTree = "<group>";
+		};
+		B41238063C92631098E726E2 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMBEEPSessionManager.m;
+			path = TCMMillionMonkeys/TCMMMBEEPSessionManager.m;
+			sourceTree = "<group>";
+		};
+		BA4E3E426E3F207CDB14DFA5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = UserChangeOperation.m;
+			path = UserChangeOperation.m;
+			sourceTree = "<group>";
+		};
+		C5B3BC4F3344DF8A207AD358 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			path = SEECollaboration.m;
+			sourceTree = "<group>";
+		};
+		C667CEF6D95A0B9A75774D08 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMLogStatisticsEntry.m;
+			path = TCMMMLogStatisticsEntry.m;
+			sourceTree = "<group>";
+		};
+		C750C33A390150A5C305A9D0 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			path = SEEiOSTextStorage.m;
+			sourceTree = "<group>";
+		};
+		CCC3C5FE683ABB4517363C3B = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			path = SEEiOSCompatibility.m;
+			sourceTree = "<group>";
+		};
+		CEEEDF83C345D6B5EDC3E336 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = GenericSASLProfile.m;
+			path = GenericSASLProfile.m;
+			sourceTree = "<group>";
+		};
+		D377D1E99099A02B2CBE3D0E = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMBEEPManagementProfile.m;
+			path = TCMBEEP/TCMBEEPManagementProfile.m;
+			sourceTree = "<group>";
+		};
+		D7CE02CCD8CEF4A26A0D0421 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = NSNetServiceTCMAdditions.m;
+			path = TCMFoundation/NSNetServiceTCMAdditions.m;
+			sourceTree = "<group>";
+		};
+		D836AB77B7B33DFD35CD918D = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = SEEiOSTextStorage.h;
+			sourceTree = "<group>";
+		};
+		D914C61C33069ED6BE16DEFE = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMBEEPFrame.m;
+			path = TCMBEEP/TCMBEEPFrame.m;
+			sourceTree = "<group>";
+		};
+		E25323C3E616BB6054E17A08 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.script.python;
+			path = generate_project.py;
+			sourceTree = "<group>";
+		};
+		E45AEABB3EA2F12CAD6C47B6 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = "SubEthaEdit-iOS-Prefix.pch";
+			sourceTree = "<group>";
+		};
+		E4602BB88A2F242A3CE793E5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = CollaborativeTextView.swift;
+			sourceTree = "<group>";
+		};
+		E637417DC16EF19DE493729D = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = DocumentView.swift;
+			sourceTree = "<group>";
+		};
+		E9CF64107B2ACAD7AFA83C9D = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMMMNoOperation.m;
+			path = TCMMillionMonkeys/TCMMMNoOperation.m;
+			sourceTree = "<group>";
+		};
+		F5BF48AA40CAD7891EB709FC = {
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			isa = PBXFileReference;
+			path = SubEthaEdit.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		F60FF34F7D5C798E90187257 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMBEEPSession.m;
+			path = TCMBEEP/TCMBEEPSession.m;
+			sourceTree = "<group>";
+		};
+		FD474EDF9F5DC8D4884A2751 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			name = TCMBEEPChannel.m;
+			path = TCMBEEP/TCMBEEPChannel.m;
+			sourceTree = "<group>";
+		};
+		FDF52351834EE411F0031D54 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = Shims/Cocoa/Cocoa.h;
+			sourceTree = "<group>";
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C18F88D444D8FE65E18D39E9 = {
+			buildActionMask = 2147483647;
+			files = (
+			);
+			isa = PBXFrameworksBuildPhase;
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2AC8BA37DAC32D5437812408 = {
+			children = (
+				F5BF48AA40CAD7891EB709FC,
+			);
+			isa = PBXGroup;
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4EAE695AD1F489F78EA3E1C6 = {
+			children = (
+				8103874AFE64A9368299E783,
+				6264F01F50B7575E9EFD3EC6,
+				A3B7C03180F13F063C861FFB,
+				AA5E1785CC9CB923634C2CD0,
+				78293C213848B86FA7E3E3C8,
+				E25323C3E616BB6054E17A08,
+				2AC8BA37DAC32D5437812408,
+			);
+			isa = PBXGroup;
+			sourceTree = "<group>";
+		};
+		6264F01F50B7575E9EFD3EC6 = {
+			children = (
+				AA17E49A8EE7AF8593594DD0,
+				E4602BB88A2F242A3CE793E5,
+				101531A29493BEF0CF6BD7F8,
+				E637417DC16EF19DE493729D,
+				A2D31CDAD7E679A11B239514,
+				B213C3C51AA2B7694BB44536,
+				79EDD92C728D8E632BAD21A1,
+			);
+			isa = PBXGroup;
+			path = Sources/App;
+			sourceTree = "<group>";
+		};
+		78293C213848B86FA7E3E3C8 = {
+			children = (
+				AAC752E9E7B980A655A97B67,
+			);
+			isa = PBXGroup;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8103874AFE64A9368299E783 = {
+			children = (
+				67B334E35E603992C471C258,
+				917C15590773B48C1C2483E6,
+				FD474EDF9F5DC8D4884A2751,
+				D914C61C33069ED6BE16DEFE,
+				578F2D4FDF57C852B740B1E4,
+				D377D1E99099A02B2CBE3D0E,
+				4BF814B315CCE68729C78477,
+				6EFDBA4CE95AF3E4B5D4D942,
+				F60FF34F7D5C798E90187257,
+				B41238063C92631098E726E2,
+				88DC80871F2C61C15C612BA1,
+				7C98D397F6E5E3048FBC00A7,
+				925328025A649E9A6EE232B9,
+				E9CF64107B2ACAD7AFA83C9D,
+				49C52D5EF09D58F8D2215FCC,
+				76CCE6F9486DA40B7BDBBE2C,
+				25A2401C0FCDD0579E7D81BD,
+				2EAB17ED5ACE5B4B521F81AF,
+				92B74FAFDC3422B05CDC7392,
+				684AE20C50B7E3CDF35D0D55,
+				37848245BA89C30EC0893791,
+				1240F6FCE8177986360B8FA7,
+				A53468AC658ACE8810F5B909,
+				17B95C9E9D6A0AC0D415BC21,
+				50472EB1C4CF5EEDFBF80A48,
+				D7CE02CCD8CEF4A26A0D0421,
+				1158F682BCB8F9B70605165C,
+				539595EA41A2B309D636AF12,
+				7FDF5F9040D4AFBF08DF9474,
+				57C51EF1C9E40110BAA4ED23,
+				5CA7993EA8524D38675B7BCD,
+				81D41EF809AEE8C148A405C1,
+				A91C795E37CD56FB900AB890,
+				BA4E3E426E3F207CDB14DFA5,
+				9EF617FE7CF1B018CBEA2A14,
+				7A4CCE66A0931A78EB2BFDD7,
+				CEEEDF83C345D6B5EDC3E336,
+				4B3DF5241ABC03902BD22316,
+				21F4C1C19EA2621188C16BFD,
+				4BF6B07F26F95B069D5FD29A,
+				6F4092CB75B86BA9B34322A7,
+				C667CEF6D95A0B9A75774D08,
+				9271A3FFEED3D1E05D7DE547,
+				275C6035DF1F053DE16453B7,
+				9CAFF774C02846972E98CE95,
+			);
+			isa = PBXGroup;
+			name = "Shared (SubEthaEdit-Mac)";
+			path = "../SubEthaEdit-Mac/Source";
+			sourceTree = "<group>";
+		};
+		A3B7C03180F13F063C861FFB = {
+			children = (
+				3F34119213574E0D5EB0BB06,
+				C5B3BC4F3344DF8A207AD358,
+				2E61FF7A556D7DAFFD92E6A0,
+				8465E0FB515056D125CCEC97,
+				76D99B5BE64BC7AD68E303AC,
+				D836AB77B7B33DFD35CD918D,
+				C750C33A390150A5C305A9D0,
+				AD4A2A03DF1BCC4F71655CAF,
+				764889B5FECEE2D70FE17073,
+			);
+			isa = PBXGroup;
+			path = Sources/Core;
+			sourceTree = "<group>";
+		};
+		AA5E1785CC9CB923634C2CD0 = {
+			children = (
+				3702CC9C50705390260F0189,
+				8B7818C7328197245F874A15,
+				CCC3C5FE683ABB4517363C3B,
+				FDF52351834EE411F0031D54,
+				9398A60530A1C93D5C6EB984,
+				E45AEABB3EA2F12CAD6C47B6,
+			);
+			isa = PBXGroup;
+			path = Sources/Support;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D = {
+			buildConfigurationList = FF064009BFBAE8E986428C4F;
+			buildPhases = (
+				C4D5163706E5908DC9E032F3,
+				C18F88D444D8FE65E18D39E9,
+				4FDAD6DB49035FA75C21467D,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			isa = PBXNativeTarget;
+			name = "SubEthaEdit-iOS";
+			productName = SubEthaEdit;
+			productReference = F5BF48AA40CAD7891EB709FC;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 = {
+			attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2700; };
+			buildConfigurationList = A1806D8FE767B99D399E13F3;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			isa = PBXProject;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4EAE695AD1F489F78EA3E1C6;
+			productRefGroup = 2AC8BA37DAC32D5437812408;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4FDAD6DB49035FA75C21467D = {
+			buildActionMask = 2147483647;
+			files = (
+			);
+			isa = PBXResourcesBuildPhase;
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C4D5163706E5908DC9E032F3 = {
+			buildActionMask = 2147483647;
+			files = (
+				7C9B0ED4F67C025A5D1652F2,
+				9B07996DF47BBDD93557A056,
+				146C1B2EC7D9FB45A3227F57,
+				CC6D1CFFBFF9479A2A7E482C,
+				9C23FE83C3F420EA90D07B37,
+				15A95616CCF6E7CC88BD5FD7,
+				58B8F6E124AD9B8755621493,
+				E5C69F06B2A80F8B13D9AE68,
+				9C9AD81BF12BE33EB182DFB3,
+				B293C1CFA3432493DF91B3A2,
+				60E4615781E9B3ED41C13D20,
+				70FA93727952FD472BCF26FF,
+				A887AD7171D19698199EE429,
+				3BE7CAD06E3393308667611F,
+				A68C366F04D02535A345EF19,
+				7CDDB19FD4C77FE90F7C3078,
+				9D275634577938467739BB6F,
+				DBBC8C9AAE5F886CCDC71393,
+				7EA4A4DC3EF11BF073DCE6EC,
+				56AA8B08ECA9BD06D6A05B28,
+				34977E01EE9C8B2ECEE51F2B,
+				91E5115F501C11710FA49FE4,
+				08130E886F4778DEEC5A1751,
+				CB39D6855495E4D331F34BB3,
+				5A1C55D5B8EB29032915ED5E,
+				F4A9586B6BF74A6E2EFC718E,
+				3E8BE2644A87D2E1F937AD49,
+				09C44812587FCC3985EC5BEB,
+				29C45EDBEF8DA6DEDD45238F,
+				6A5E8694C8AA0C891589E509,
+				11F6D08380C3497B7AF78852,
+				FCCE83432162A5D7DCF0D4D2,
+				C64596725D8F805A90B2D159,
+				E28671046125E6B93268711B,
+				25FC47F089A0123C31A7B255,
+				49280E1F3EF386DDBE8D1255,
+				78347B4FCD76A27A328BFDCA,
+				A3B4BDA38CEAAF670D1F3285,
+				9CC2E7667EF6328A059F6402,
+				9F456B069E3A93F0BB05C35C,
+				D65C01AC492967E2FAC146CE,
+				2242E425B7E04ECE3E15DF25,
+				60D300893E208E92B6C660E3,
+				21D694A4731C645BC8B183E3,
+				4E62640BBC5D85B0A686DE02,
+				67EC0F6DB212F94F4A75BFC4,
+				07F668C59941F730E42E628E,
+				0C32B2AB2581FDF2E9881103,
+				74E024723D2B7EBBEA9419FE,
+				D35EA23C4095136A8C12AE09,
+				3E978D309CB354A972D13810,
+				EE719C5FBC47B3AE17590B38,
+				80D586DCF83B89D45A6A96C4,
+				676C6A12678C1123B06CE76E,
+				A0AC70AAA79C082A4FB2CAA1,
+				0C8DF46FC0F3773C510855DE,
+				AA28A8CBC811CBB723C8785B,
+				69A2DEB7FAD74C04B30F1E32,
+			);
+			isa = PBXSourcesBuildPhase;
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		41EC14BFA61A85B336E4F999 = {
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "Sources/Support/SubEthaEdit-iOS-Prefix.pch";
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = ("$(SRCROOT)/Sources/Support/Shims", "$(SRCROOT)/Sources/Support", "$(SRCROOT)/Sources/Core", "$(SRCROOT)/../SubEthaEdit-Mac/Source", "$(SRCROOT)/../SubEthaEdit-Mac/Source/TCMBEEP", "$(SRCROOT)/../SubEthaEdit-Mac/Source/TCMMillionMonkeys", "$(SRCROOT)/../SubEthaEdit-Mac/Source/TCMFoundation");
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SubEthaEdit;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "SubEthaEdit looks for people sharing documents on your local network and connects to them.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = de.opensource.SubEthaEdit.iOS;
+				PRODUCT_NAME = SubEthaEdit;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "Sources/Support/SubEthaEdit-iOS-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			isa = XCBuildConfiguration;
+			name = Debug;
+		};
+		6AFE22E70BE079CBB63426F8 = {
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = "TCM_NO_DEBUG NS_BLOCK_ASSERTIONS NDEBUG $(inherited)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			isa = XCBuildConfiguration;
+			name = Release;
+		};
+		8668ED08E8535986A57FA16B = {
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "Sources/Support/SubEthaEdit-iOS-Prefix.pch";
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = ("$(SRCROOT)/Sources/Support/Shims", "$(SRCROOT)/Sources/Support", "$(SRCROOT)/Sources/Core", "$(SRCROOT)/../SubEthaEdit-Mac/Source", "$(SRCROOT)/../SubEthaEdit-Mac/Source/TCMBEEP", "$(SRCROOT)/../SubEthaEdit-Mac/Source/TCMMillionMonkeys", "$(SRCROOT)/../SubEthaEdit-Mac/Source/TCMFoundation");
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SubEthaEdit;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "SubEthaEdit looks for people sharing documents on your local network and connects to them.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = de.opensource.SubEthaEdit.iOS;
+				PRODUCT_NAME = SubEthaEdit;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "Sources/Support/SubEthaEdit-iOS-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			isa = XCBuildConfiguration;
+			name = Release;
+		};
+		D48F58F8CA231B2301441318 = {
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1 $(inherited)";
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			isa = XCBuildConfiguration;
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1806D8FE767B99D399E13F3 = {
+			buildConfigurations = (
+				D48F58F8CA231B2301441318,
+				6AFE22E70BE079CBB63426F8,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+			isa = XCConfigurationList;
+		};
+		FF064009BFBAE8E986428C4F = {
+			buildConfigurations = (
+				41EC14BFA61A85B336E4F999,
+				8668ED08E8535986A57FA16B,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+			isa = XCConfigurationList;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595;
+}

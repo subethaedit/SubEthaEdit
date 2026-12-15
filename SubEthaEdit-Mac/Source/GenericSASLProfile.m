@@ -10,6 +10,11 @@
 @implementation GenericSASLProfile
 + (NSDictionary *)parseBLOBData:(NSData *)aData {
     NSMutableDictionary *result = [NSMutableDictionary dictionary];
+#if TARGET_OS_IPHONE
+    // NSXMLDocument is not available on iOS; SASL authentication (used with
+    // the seed server) is not supported there yet, so nothing gets parsed.
+    return result;
+#else
     NSXMLDocument *document = [[NSXMLDocument alloc] initWithData:aData options:0 error:nil];
     NSXMLElement *blobNode = (NSXMLElement *)[[document nodesForXPath:@"/blob" error:nil] lastObject];
     if (blobNode) {
@@ -33,6 +38,7 @@
         }
     }
     return result;
+#endif
 }
 
 

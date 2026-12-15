@@ -63,6 +63,7 @@ typedef enum TCMMMSessionClientState {
 - (BOOL)isReceivingContent;
 - (void)validateEditability;
 - (BOOL)handleOperation:(TCMMMOperation *)aOperation;
+- (NSAttributedString *)textStorage;
 @end
 
 

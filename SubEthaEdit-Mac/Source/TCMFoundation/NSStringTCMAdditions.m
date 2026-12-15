@@ -16,7 +16,12 @@
     static NSNumberFormatter *mThousandSeparatingNumberFormatter = nil;
     if (!mThousandSeparatingNumberFormatter) {
         mThousandSeparatingNumberFormatter = [NSNumberFormatter new];
+#if TARGET_OS_IPHONE
+        [mThousandSeparatingNumberFormatter setNumberStyle:NSNumberFormatterDecimalStyle];
+        [mThousandSeparatingNumberFormatter setMaximumFractionDigits:0];
+#else
         [mThousandSeparatingNumberFormatter setFormat:@"#,###,###,###,###,###,###,###,###,##0"];
+#endif
     }
     return [mThousandSeparatingNumberFormatter stringFromNumber:aNumber];
 }
@@ -57,6 +62,9 @@
 }
 
 + (NSString *)stringWithAddressData:(NSData *)aData cyrusSASLCompatible:(BOOL)cyrusSASLCompatible {
+    if ([aData length] < sizeof(struct sockaddr)) {
+        return @"no address"; // e.g. a session that failed before it connected
+    }
     struct sockaddr *socketAddress = (struct sockaddr *)[aData bytes];
     
     // IPv6 Addresses are "FFFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF" at max, which is 40 bytes (0-terminated)

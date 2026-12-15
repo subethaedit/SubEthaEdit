@@ -12,7 +12,9 @@
 #import "TCMRendezvousBrowser.h"
 #import "TCMHost.h"
 #import <SystemConfiguration/SystemConfiguration.h>
+#if !TARGET_OS_IPHONE
 #import <TCMPortMapper/TCMPortMapper.h>
+#endif
 
 NSString * const VisibilityPrefKey = @"VisibilityPrefKey";
 NSString * const AutoconnectPrefKey = @"shouldAutoConnect";
@@ -103,9 +105,13 @@ NSString * const TCMMMPresenceTXTRecordNameKey = @"name";
         [defaultCenter addObserver:self selector:@selector(TCM_didAcceptSession:) name:TCMMMBEEPSessionManagerDidAcceptSessionNotification object:[TCMMMBEEPSessionManager sharedInstance]];
         [defaultCenter addObserver:self selector:@selector(TCM_didEndSession:) name:TCMMMBEEPSessionManagerSessionDidEndNotification object:[TCMMMBEEPSessionManager sharedInstance]];
         I_resolveUnconnectedFoundNetServicesTimer = [NSTimer scheduledTimerWithTimeInterval:90. target:self selector:@selector(resolveUnconnectedFoundNetServices:) userInfo:nil repeats:YES];
+#if TARGET_OS_IPHONE
+        [[NSUserDefaults standardUserDefaults] addObserver:self forKeyPath:AutoconnectPrefKey options:0 context:nil];
+#else
         [defaultCenter addObserver:self selector:@selector(broadcastMyReachability) name:TCMPortMapperDidFinishWorkNotification object:[TCMPortMapper sharedInstance]];
         // bind to user defaults
         [[NSUserDefaultsController sharedUserDefaultsController] addObserver:self forKeyPath:[@"values." stringByAppendingString:AutoconnectPrefKey] options:0 context:nil];
+#endif
         
     }
     return self;
@@ -153,8 +159,12 @@ NSString * const TCMMMPresenceTXTRecordNameKey = @"name";
 }
 
 - (NSString *)serviceName {
+#if TARGET_OS_IPHONE
+	NSString *result = [[UIDevice currentDevice] name];
+#else
     NSString *computerName = CFBridgingRelease(SCDynamicStoreCopyComputerName(NULL,NULL));
 	NSString *result = [NSString stringWithFormat:@"%@@%@",NSUserName(),computerName];
+#endif
 	int listeningPort = [[TCMMMBEEPSessionManager sharedInstance] listeningPort];
 	if (listeningPort != 6942) {
 		result = [result stringByAppendingFormat:@"_%d",listeningPort];
@@ -395,6 +405,9 @@ NSString * const TCMMMPresenceTXTRecordNameKey = @"name";
 
 // se also applicationConnectionURL of SEEConnectionManager
 - (NSString *)myReachabilityURLString {
+#if TARGET_OS_IPHONE
+    return @"";
+#else
     TCMPortMapper *pm = [TCMPortMapper sharedInstance];
     TCMPortMapping *mapping = [[pm portMappings] anyObject];
     if ([pm externalIPAddress] && ![[pm externalIPAddress] isEqual:@"0.0.0.0"] && [mapping mappingStatus]==TCMPortMappingStatusMapped && [self isVisible]) {
@@ -402,6 +415,7 @@ NSString * const TCMMMPresenceTXTRecordNameKey = @"name";
     } else {
         return @"";
     }
+#endif
 }
 
 - (void)broadcastMyReachability {

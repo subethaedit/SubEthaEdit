@@ -12,13 +12,18 @@
 #import "TCMMMState.h"
 #import "TCMMMLoggingState.h"
 #import "TCMMMOperation.h"
+#import "TCMMMMessage.h"
 #import "SessionProfile.h"
+#if !TARGET_OS_IPHONE
 #import "SEEDocumentController.h"
+#endif
 #import "SelectionOperation.h"
 #import "UserChangeOperation.h"
 #import "time.h"
+#if !TARGET_OS_IPHONE
 #import "PlainTextDocument.h"
 #import "FoldableTextStorage.h"
+#endif
 
 #define kProcessingTime 0.5
 #define kWaitingTime 0.1
@@ -89,6 +94,8 @@ NSString * const TCMMMSessionTextStorageKey = @"TextStorage";
     if (self) {
         if (NSClassFromString(@"NSApplication")) {
             I_helper = [[NSClassFromString(@"TCMMMSessionAppKitHelper") alloc] init];
+        } else if (NSClassFromString(@"TCMMMSessionUIKitHelper")) {
+            I_helper = [[NSClassFromString(@"TCMMMSessionUIKitHelper") alloc] init];
         } else {
             I_helper = [[NSClassFromString(@"TCMMMSessionFoundationHelper") alloc] init];
         }
@@ -1077,7 +1084,7 @@ NSString * const TCMMMSessionTextStorageKey = @"TextStorage";
     }
     [[self document] session:self didReceiveContent:aContent];
     if (!loggingStateRep) {
-    	[loggingState addOperationsForAttributedStringState:[(PlainTextDocument *)[self document] textStorage]];
+    	[loggingState addOperationsForAttributedStringState:[[self document] textStorage]];
     }
 }
 
@@ -1229,7 +1236,7 @@ NSString * const TCMMMSessionTextStorageKey = @"TextStorage";
     TCMMMState *state=[I_statesByClientID objectForKey:peerUserID];
     if (state) {
         if ([self isServer]) {
-            id lastMessage = [state lastIncomingMessage];
+            TCMMMMessage *lastMessage = [state lastIncomingMessage];
             id lastOperation = [lastMessage operation];
             // this only needs to be done when the user closes the window while receiving content. in that state the leave operation of the client doesn't get through. This might also be done for future clients which don't send a proper leave operation on close.
             BOOL isUserChange = [[[lastOperation class] operationID] isEqualToString:[UserChangeOperation operationID]];

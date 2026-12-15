@@ -1,0 +1,8 @@
+//  SubEthaEdit-iOS-Prefix.pch
+//  SubEthaEdit-iOS
+//
+//  iOS counterpart to SubEthaEdit_Prefix.pch for the shared networking sources.
+
+#ifdef __OBJC__
+    #import "SEEiOSCommon.h"
+#endif
