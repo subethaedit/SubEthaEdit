@@ -99,6 +99,14 @@ struct DocumentView: View {
             .navigationTitle(observer.title)
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
+                if observer.state != .ended,
+                   let url = SEECollaboration.sharedInstance.shareURL(for: observer.document) {
+                    ToolbarItem(placement: .primaryAction) {
+                        ShareLink(item: url, subject: Text(observer.title)) {
+                            Label("Share Link", systemImage: "square.and.arrow.up")
+                        }
+                    }
+                }
                 ToolbarItem(placement: .primaryAction) {
                     participantsMenu
                 }
