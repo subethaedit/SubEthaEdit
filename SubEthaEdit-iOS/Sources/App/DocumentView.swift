@@ -3,6 +3,33 @@
 
 import Observation
 import SwiftUI
+import UniformTypeIdentifiers
+
+/// The document's text as a .txt file named after it, for the share sheet.
+/// The text is read when the share sheet asks for it, so it is current.
+struct DocumentTextFile: Transferable {
+    let document: SEEiOSDocument
+
+    var filename: String {
+        var name = document.session.filename() ?? document.displayName
+        name = name.replacingOccurrences(of: "/", with: "-")
+        if name.isEmpty { name = String(localized: "Untitled") }
+        return (name as NSString).pathExtension.isEmpty ? name + ".txt" : name
+    }
+
+    static var transferRepresentation: some TransferRepresentation {
+        FileRepresentation(exportedContentType: .plainText) { file in
+            let directory = FileManager.default.temporaryDirectory
+                .appendingPathComponent("Shared", isDirectory: true)
+                .appendingPathComponent(UUID().uuidString, isDirectory: true)
+            try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+            let url = directory.appendingPathComponent(file.filename)
+            try file.document.textStorage.string.write(to: url, atomically: true, encoding: .utf8)
+            return SentTransferredFile(url)
+        }
+        ProxyRepresentation { file in file.document.textStorage.string }
+    }
+}
 
 /// Tracks a SEEiOSDocument's notifications for SwiftUI.
 @Observable
@@ -99,11 +126,11 @@ struct DocumentView: View {
             .navigationTitle(observer.title)
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                if observer.state != .ended,
-                   let url = SEECollaboration.sharedInstance.shareURL(for: observer.document) {
+                if observer.state == .editing || observer.state == .ended {
                     ToolbarItem(placement: .primaryAction) {
-                        ShareLink(item: url, subject: Text(observer.title)) {
-                            Label("Share Link", systemImage: "square.and.arrow.up")
+                        let file = DocumentTextFile(document: observer.document)
+                        ShareLink(item: file, preview: SharePreview(file.filename)) {
+                            Label("Share", systemImage: "square.and.arrow.up")
                         }
                     }
                 }

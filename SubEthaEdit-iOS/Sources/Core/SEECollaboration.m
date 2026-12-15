@@ -255,58 +255,6 @@ static NSString * const SEEiOSUserImageSize = @"64";
     }
 }
 
-- (NSURL *)shareURLForDocument:(SEEiOSDocument *)aDocument {
-    TCMMMSession *session = [aDocument session];
-    NSString *hostID = [session hostID];
-    if (hostID == nil) return nil;
-
-    NSURLComponents *components = [NSURLComponents new];
-    components.scheme = @"see";
-
-    // 1. The address we were given for the host, if we connected via a URL.
-    for (SEEConnection *connection in [self connections]) {
-        NSURL *url = [connection URL];
-        if ([[connection userID] isEqualToString:hostID] && [url host]) {
-            NSURLComponents *given = [NSURLComponents componentsWithURL:url resolvingAgainstBaseURL:NO];
-            components.percentEncodedHost = given.percentEncodedHost;
-            components.port = given.port;
-            break;
-        }
-    }
-    // 2. The host's Bonjour name, which works for anyone on the same network.
-    if (components.host == nil) {
-        NSDictionary *status = [[TCMMMPresenceManager sharedInstance] statusOfUserID:hostID];
-        for (NSNetService *service in [status objectForKey:@"NetServices"]) {
-            NSString *hostName = [service hostName];
-            if ([hostName length] && [service port] > 0) {
-                if ([hostName hasSuffix:@"."]) hostName = [hostName substringToIndex:[hostName length] - 1];
-                components.host = hostName;
-                components.port = @([service port]);
-                break;
-            }
-        }
-    }
-    // 3. The address of the connection we have to the host.
-    if (components.host == nil) {
-        NSData *addressData = [[[TCMMMBEEPSessionManager sharedInstance] sessionForUserID:hostID] peerAddressData];
-        NSString *address = addressData ? [NSString stringWithAddressData:addressData] : nil;
-        if (address == nil || [address hasPrefix:@"no address"]) return nil;
-        // An IPv6 zone ("[fe80::1%en0]") has to be percent-encoded in a URL.
-        NSString *encoded = [address stringByReplacingOccurrencesOfString:@"%" withString:@"%25"];
-        NSURLComponents *peer = [NSURLComponents componentsWithString:[@"see://" stringByAppendingString:encoded]];
-        if (peer.percentEncodedHost == nil) return nil;
-        components.percentEncodedHost = peer.percentEncodedHost;
-        components.port = peer.port;
-    }
-
-    NSString *filename = [session filename];
-    if ([filename length]) {
-        components.path = [@"/" stringByAppendingString:filename];
-    }
-    components.queryItems = @[[NSURLQueryItem queryItemWithName:@"sessionID" value:[session sessionID]]];
-    return [components URL];
-}
-
 - (void)closeDocument:(SEEiOSDocument *)aDocument {
     [aDocument close];
     [_documents removeObject:aDocument];

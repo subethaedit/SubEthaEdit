@@ -40,10 +40,6 @@ extern NSNotificationName const SEECollaborationDidChangeNotification;
 /// Requests to join an announced document. Returns the already open document if any.
 - (nullable SEEiOSDocument *)joinSession:(TCMMMSession *)aSession onConnection:(SEEConnection *)aConnection;
 
-/// A see:// link to a joined document's host, in the form the Mac shares
-/// (see://host:port/name?sessionID=…), or nil if the host's address is unknown.
-- (nullable NSURL *)shareURLForDocument:(SEEiOSDocument *)aDocument;
-
 /// Closes (leaves) and forgets a joined document.
 - (void)closeDocument:(SEEiOSDocument *)aDocument;
 
