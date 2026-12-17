@@ -56,7 +56,9 @@ static void callBackWriteStream(CFWriteStreamRef stream, CFStreamEventType type,
 - (void)TCM_startTLSHandshake;
 - (void)TCM_listenForTLSHandshake;
 - (void)TCM_checkForCompletedTLSHandshakeAndRestartManagementChannel;
+#if !TARGET_OS_IPHONE
 - (CFArrayRef)TCM_sslCertificatesFromKeychain:(const char *)kcName encryptOnly:(CSSM_BOOL)encryptOnly usedKeychain:(SecKeychainRef*)pKcRef;
+#endif
 //- (BOOL)TCM_parseData:(NSData *)data forElement:(NSString **)element attributes:(NSDictionary **)attributes content:(NSString **)content;
 @end
 
@@ -70,12 +72,20 @@ static void callBackWriteStream(CFWriteStreamRef stream, CFStreamEventType type,
 #endif
 
 static CFArrayRef certArrayRef = NULL;
+#if !TARGET_OS_IPHONE
 static SecKeychainRef kcRef;
+#endif
 static NSString *dhparamKeyPath = nil;
+#if !TARGET_OS_IPHONE
 static NSString *keychainPassword = nil;
+#endif
 static NSData *dhparamData = nil;
 
 + (void)prepareDiffiHellmannParameters {
+#if TARGET_OS_IPHONE
+    // generating the parameters needs /usr/bin/openssl; TLS is not supported on iOS yet
+    [[NSNotificationQueue defaultQueue] enqueueNotification:[NSNotification notificationWithName:@"TCMBEEPTempCertificateCreationForSSLDidFinish" object:self] postingStyle:NSPostASAP coalesceMask:NSNotificationNoCoalescing forModes:nil];
+#else
     NSString *path = nil;
     NSArray *userDomainPaths = NSSearchPathForDirectoriesInDomains(NSCachesDirectory, NSUserDomainMask, YES);
     NSEnumerator *enumerator = [userDomainPaths objectEnumerator];
@@ -102,8 +112,10 @@ static NSData *dhparamData = nil;
         [opensslTask launch];
         [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(dhparamsTaskDidFinish:) name:NSTaskDidTerminateNotification object:opensslTask];
 	}
+#endif
 }
 
+#if !TARGET_OS_IPHONE
 + (void)dhparamsTaskDidFinish:(NSNotification *)aNotification {
     [[NSNotificationCenter defaultCenter] removeObserver:self name:NSTaskDidTerminateNotification object:[aNotification object]];
 
@@ -114,8 +126,10 @@ static NSData *dhparamData = nil;
 	dhparamData = [NSData dataWithContentsOfFile:dhparamKeyPath options:0 error:&error];
     [[NSNotificationQueue defaultQueue] enqueueNotification:[NSNotification notificationWithName:@"TCMBEEPTempCertificateCreationForSSLDidFinish" object:self] postingStyle:NSPostASAP coalesceMask:NSNotificationNoCoalescing forModes:nil];
 }
+#endif
 
 + (void)setAnonCiphersOnStreamData:(CFDataRef)inSocketDataRef dhParams:(BOOL)aFlag{
+#if !TARGET_OS_IPHONE
 	CFDataRef data = inSocketDataRef;
 	
 	// Extract the SSLContextRef from the CFData
@@ -134,6 +148,7 @@ static NSData *dhparamData = nil;
 		SSLSetDiffieHellmanParams(sslContext,[dhparamData bytes],[dhparamData length]);
 //		printf("SSLSetDiffieHellmanParams with error: %d\n",(int)err);
 	}
+#endif
 }
 
 - (void)TCM_initHelper {
@@ -723,6 +738,7 @@ static NSData *dhparamData = nil;
     }
 }
 
+#if !TARGET_OS_IPHONE
 #define KC_DB_PATH		"Library/Keychains"	
 - (CFArrayRef)TCM_sslCertificatesFromKeychain:(const char *)kcName	// may be NULL, i.e., use default
 								  encryptOnly:(CSSM_BOOL)encryptOnly
@@ -845,6 +861,7 @@ static NSData *dhparamData = nil;
 //		return identities;
 //	}
 }
+#endif
 
 - (void)TCM_listenForTLSHandshake
 {

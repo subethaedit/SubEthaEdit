@@ -10,7 +10,13 @@
 #import "TCMBEEPManagementProfile.h"
 #import "TCMBEEPSASLProfile.h"
 
+#if TARGET_OS_IPHONE
+// netinet/tcp_seq.h is not in the iOS SDK
+#define SEQ_LEQ(a, b)    ((int)((a)-(b)) <= 0)
+#define SEQ_GT(a, b)     ((int)((a)-(b)) > 0)
+#else
 #import <netinet/tcp_seq.h> // sequence number comparison
+#endif
 
 #define MAXWINDOWSIZE 131072
 
