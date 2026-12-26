@@ -827,7 +827,7 @@ static NSMenu *S_defaultMenu=nil;
         [pasteboard setString:[[textStorage string] substringWithRange:selectedRange] forType:NSPasteboardTypeString];		
 		return YES;
 	}
-	return NO;
+	return [super writeSelectionToPasteboard:pasteboard type:type];
 }
 
 #pragma mark Folding Related Methods
